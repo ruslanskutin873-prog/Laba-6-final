@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 520" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="cloud" x2="0" y2="1">
+      <stop stop-color="#fff" stop-opacity=".85"/><stop offset="1" stop-color="#fff" stop-opacity=".34"/>
+    </linearGradient>
+    <linearGradient id="far" x2=".12" y2="1">
+      <stop stop-color="#b0dafa"/><stop offset="1" stop-color="#def4ff"/>
+    </linearGradient>
+    <linearGradient id="snow" x2=".3" y2="1">
+      <stop stop-color="white"/><stop offset="1" stop-color="#d7f0ff"/>
+    </linearGradient>
+    <linearGradient id="ice" x1="0" y1="0" x2=".15" y2="1">
+      <stop stop-color="#96c7f5"/><stop offset="1" stop-color="#bfe7ff"/>
+    </linearGradient>
+    <linearGradient id="light" x1="0" y1=".5" x2="1" y2=".5">
+      <stop stop-color="#72bbed"/><stop offset="1" stop-color="#bdeaff"/>
+    </linearGradient>
+    <linearGradient id="edge" x2="0" y2="1">
+      <stop stop-color="#caedff"/><stop offset="1" stop-color="#7dc6fa"/>
+    </linearGradient>
+  </defs>
+  <g fill="url(#cloud)">
+    <path d="M37 213q11-12 38-12l40-1q10-21 32-19 20-40 59-33 25 4 38 32 27-9 49 17 42-1 67 15Z"/>
+    <path d="M1102 297q20-11 60-10 15-23 45-16 13-27 44-27 37 0 51 35 41-6 69 17Z"/>
+    <path opacity=".6" d="M1363 188q29-11 70-12 17-28 47-22 13-23 42-25 46-2 64 42l27 2v15Z"/>
+    <path opacity=".55" d="M332 277q33-11 62-9 12-20 34-17 26-31 60 6 22-4 36 11 31 1 43 9Z"/>
+  </g>
+  <g fill="#fff" opacity=".65">
+    <rect x="283" y="225" width="115" height="4" rx="2"/><rect x="407" y="225" width="24" height="4" rx="2"/>
+    <rect x="1067" y="306" width="88" height="3" rx="2"/><rect x="1425" y="202" width="66" height="3" rx="2"/>
+  </g>
+  <!-- Distant snowy ridges -->
+  <path fill="url(#far)" d="m0 345 87-42 170 99 72-40 40 14 67-52 31 23 25-2 88 69 25-6 100 48 52-12 75 13 76-26 43-3 72-62 24 11 94-65 33 32 34 9 23 26 52 24 42-13 94-60 61 46 69-15v159H0Z"/>
+  <path fill="url(#snow)" d="m318 369 11-7 40 14 67-52 31 23 25-2 88 69-85-39-29-6-27-27-18 25-19 3-37 34Zm648 46 57-49 24 11 94-65 33 32 34 9 23 26 52 24-89-22-31-18-14-26-12 18-21-5-47 41-27 6-16-13Z"/>
+  <path fill="#f3fbff" d="m876 459 86-44 66-26 91 52 71-32 31-4 66-41 118 106 9 44H0V383l187-33 182 82 92-26 19-9 62 35 18-10 48 8 73 35 80-9Z"/>
+  <path fill="#c6e7ff" d="m1028 389 91 52 71-32-66 63-75-45-21-6-69 11Zm-548 8 72 44-40 15Z"/>
+  <!-- Faceted mountains, left -->
+  <path fill="url(#ice)" d="M0 335 67 369 194 255 263 313 281 316 368 410 399 412 480 475 553 518H0Z"/>
+  <path fill="url(#snow)" d="m54 381 140-126 69 58 18 3 87 94-86-53-18 11-23-23-3 49-64-83-37 44-2-29Z"/>
+  <path fill="#fff" d="m194 255 69 58 18 3 87 94-53-42-34-36-17 8-24-18Z"/>
+  <path fill="#86bcec" d="m0 335 67 34 127-114-57 71-71 101-66-34Z"/>
+  <path fill="#a2cdf7" d="m135 326 2 29-34 75-62 20Zm59-71-20 56-37 44 31-60Z"/>
+  <path fill="#87bff1" d="m238 394 3-49 23 23 18-11 86 53 31 2 81 63-85-40-45 3-58-54-30 20Z"/>
+  <path fill="#d5edff" d="m174 311 64 83-12 47-44-78-47 30Z"/>
+  <!-- Right range -->
+  <path fill="url(#ice)" d="m1066 512 108-36 88-66 34-4 113-92 32 3 78-59 81 56v206Z"/>
+  <path fill="#91c5f7" d="m1183 479 79-69 34-4 113-92-64 92-62 39-41 4Z"/>
+  <path fill="url(#snow)" d="m1296 406 113-92 32 3 78-59 81 56v76l-49-33-36-52-43 50-42 8-24-25-37 51-16-6Z"/>
+  <path fill="#fff" d="m1441 317 78-59 81 56v19l-59-41-22 4-43 23Z"/>
+  <path fill="#87bdee" d="m1515 305 36 52 49 33v79l-86-108-27 10Z"/>
+  <path fill="#bbdfff" d="m1515 305-28 66-32 48-25-56 42-8Zm-109 33 24 25-32 81-53-38 24-17Z"/>
+  <path fill="#81b9ed" d="m1406 338-8 106-53-38 24-17Z"/>
+  <!-- Lower snow slopes and glacial cliffs -->
+  <path fill="#eaf8ff" d="M0 395 93 370 184 413 225 414 268 428 366 430 422 447 506 452 544 477 668 514H0Zm1600-13-93 40-67-11-48 12-43-4-55 38-102 5-72 27-64 5-83 26h627Z"/>
+  <path fill="url(#light)" d="M0 425 118 449 167 446 258 455 290 462 370 465 401 479 506 486 544 511H0Z"/>
+  <path fill="url(#edge)" d="M0 425 118 449 100 511H0Zm167 21 91 9-12 56h-91Zm123 16 80 3-9 43-70 3Z"/>
+  <path fill="#d7f4ff" d="m118 449 49-3-12 65h-55Zm172 13-32-7-12 56h45Zm80 3 31 14 18 31h-58Z"/>
+  <path fill="#fff" d="m0 397 93-27 91 43 41 1 43 14 98 2 56 17 84 5 38 25-123-22-82-9-33 7-63-14-86-5-44-12-47 4-66-9Z"/>
+  <path fill="url(#light)" d="m1118 510 84-26 73-3 49-21 126-8 43-15 107-8v81Z"/>
+  <path fill="url(#edge)" d="m1202 484 73-3 8 29h-96Zm122-24 126-8 7 58h-126Zm169-23 107-8v81h-89Z"/>
+  <path fill="#cff1ff" d="m1324 460 7 50h-48l-8-29Zm169-23-43 15 7 58h54Z"/>
+  <path fill="#fff" d="m1600 382-93 40-67-11-48 12-43-4-55 38 54-22 51 6 32-13 58 4 58-19 53-4Z"/>
+  <path fill="#f1fbff" d="m0 491 79 4 36-3 59 11 59-2 48 5 76-3 76 5 61-1 95 8 211-4 255 5 89-11 132-2 70-6 27 4 62-6 165-7v32H0Z"/>
+  <path fill="#bce9ff" d="M0 509 150 512 285 510 343 516 544 518H0Zm1600-4-156 2-38 5-121-2-98 8h413Z"/>
+</svg>

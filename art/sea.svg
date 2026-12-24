@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 440" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="depth" x2="0" y2="1">
+      <stop stop-color="#6bbcf5" stop-opacity=".66"/><stop offset="1" stop-color="#4fa4ed" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="shade" x2=".2" y2="1">
+      <stop stop-color="#489fe9"/><stop offset="1" stop-color="#92e1ff"/>
+    </linearGradient>
+    <linearGradient id="snow" x2=".2" y2="1">
+      <stop stop-color="#fff"/><stop offset="1" stop-color="#def6ff"/>
+    </linearGradient>
+    <radialGradient id="reflection" r=".5">
+      <stop stop-color="#fff6c4" stop-opacity=".68"/><stop offset="1" stop-color="#ffebc5" stop-opacity="0"/>
+    </radialGradient>
+    <path id="glint" d="M0-12Q1-1 10 0 1 1 0 12-1 1-10 0-1-1 0-12"/>
+  </defs>
+  <path fill="url(#depth)" d="M0 0h544l-22 8 24 6-84 6 55 6-155 11 115 3-60 13-145 5 113 9-45 8-141 16 73 12L0 140Zm1600 0h-460l40 6-105 9 135 6-61 7 147 12-72 7 117 8-72 12 104 7-68 5 192 14-53 8 156 14Z"/>
+  <ellipse cx="1243" cy="0" rx="162" ry="138" fill="url(#reflection)"/>
+  <g stroke="white" fill="none" stroke-linecap="round">
+    <path stroke-width="2.8" opacity=".8" d="M0 15h79m43-4h52m32 4h135m20 1h34m9-7h91m63 15h63m463-12h111m196-1h84m-182 13h78m145-8h94M60 75h132m-11-33h63m29 15h103m-53-27h79m816 1h24m175 30h68m-85-14h68m32-15h49m-27 53h112"/>
+    <path stroke-width="4" opacity=".55" d="M0 71h39m39-41h60m-19 60h47m81-6h49m21 0h11m829-28h103m22 0h15m-4 28h83m104-40h40m-23 74h56m-1318 24h72m-147 47h72m1141-32h63m16 0h83m-170 30h79M79 301h79m-44 64h156m27 0h24m1020-30h125m26 0h35"/>
+    <path stroke-width="6" opacity=".85" d="M-23 127h153m-22 102h70m178 39h83m1099-125h123m-196 66h97m-342 84h106m261-18h44"/>
+  </g>
+  <g fill="#e1f9ff">
+    <use href="#glint" x="146" y="130"/><use href="#glint" x="417" y="57"/>
+    <use href="#glint" x="1036" y="52"/><use href="#glint" x="1308" y="138"/>
+    <use href="#glint" x="1500" y="258"/><use href="#glint" x="342" y="302"/>
+    <use href="#glint" x="1227" y="376"/><use href="#glint" x="40" y="339"/>
+  </g>
+  <g fill="#4aaff0" opacity=".36">
+    <path d="m0 154 123-8 131 15-83 15L0 183Zm1450-58 150-10v26l-185-4Zm-184 144 153-13 181-6v41l-144 2-172-14Z"/>
+    <path d="m254 104 124-9 64 10-123 10Zm830-30 47-5 112 6-68 8Zm-1084 195 123 9 202 9 26 24-236 7L0 303Z"/>
+  </g>
+  <!-- Small drifting ice shelves -->
+  <path fill="url(#shade)" d="m268 89 148 2-3 13-108 4-36-6Zm843-28 116 5-7 10-103-3Z"/>
+  <path fill="url(#snow)" d="m268 89 60-7 72 3 16 6-82 6-46-2Zm843-28 53-4 53 4 10 5-46 3-56-2Z"/>
+  <path fill="url(#shade)" d="m0 110 202 28 9 22-95 10L0 153Zm1600-51-153 18-13 23 159 3 7-7Z"/>
+  <path fill="#b9f1ff" d="m106 130 50 3 6 31-46 6Zm1409-59-68 6-13 23 64 2Z"/>
+  <path fill="url(#snow)" d="M0 103 104 110 129 123 202 138 117 146 0 136ZM1600 48 1479 59 1447 77 1561 83 1600 78Z"/>
+  <path fill="url(#shade)" d="m0 247 224-3 89 24-16 29-134 11L0 291Zm1600-67-218 19-90 22 17 26 176 9 115-27Z"/>
+  <path fill="#ace9ff" d="m87 258 72 9 4 41-74-7Zm137-14 89 24-16 29-48 4Zm1068-23 94 6 17 25-94-5Zm193 35 17-44 36-9-5 41Z"/>
+  <path fill="url(#snow)" d="m0 210 88 17 59-4 77 21 89 24-154 10L0 256Zm1600-30-119-4-99 23-90 22 133 12 175-34Z"/>
+  <path fill="#fff" opacity=".72" d="m0 210 88 17 59-4 77 21-91-7-29 5L0 227Zm1600-30-119-4-99 23 102-11 60 5Z"/>
+  <path fill="#effbff" opacity=".86" d="m0 386 97 12 61 24 99 18H0Zm1600-66-42 9-41 19-67 13-85 30 180 33 55-2Z"/>
+  <path fill="#8bd3fc" d="m1365 391 180 33 55-2v18h-201Z"/>
+</svg>
