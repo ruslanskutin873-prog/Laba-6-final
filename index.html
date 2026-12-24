@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#a0d5ff">
+  <title>Пингвин в 3D</title>
+  <link rel="icon" href="./art/penguin.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css">
+  <script type="importmap">
+    { "imports": { "three": "./vendor/three.module.min.js" } }
+  </script>
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <main class="scene preview">
+    <div class="landscape" aria-hidden="true">
+      <div class="sun"></div>
+      <div class="mountains"></div>
+      <div class="sea"></div>
+      <div class="floe"></div>
+      <div class="snow"></div>
+    </div>
+
+    <header>
+      <h1><img src="./art/penguin.svg" width="48" height="48" alt="">Пингвин <span>3D</span></h1>
+      <div class="playing" aria-label="Текущая анимация">
+        <span class="meter" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+        <span id="clip">Предпросмотр</span>
+      </div>
+    </header>
+
+    <img class="poster" src="./art/preview.webp" alt="Пингвин с расправленными крыльями">
+    <model-viewer id="penguin" alt="Чёрный пингвин с белым клювом и хохолком на голове."
+      src="./penguin.glb" ios-src="./penguin.usdz" loading="eager"
+      ar ar-modes="webxr scene-viewer quick-look" ar-placement="floor" ar-scale="auto"
+      autoplay animation-name="Sway" animation-crossfade-duration="450"
+      camera-controls touch-action="none" disable-pan disable-tap interaction-prompt="none"
+      camera-target="0m 0.1949m 0m" camera-orbit="12deg 83deg 1.0145m" field-of-view="33.2deg"
+      min-camera-orbit="auto 66deg 0.9843m" max-camera-orbit="auto 91deg 1.0898m"
+      min-field-of-view="29.7deg" max-field-of-view="36.5deg"
+      shadow-intensity="0.56" shadow-softness="0.9" exposure="1"
+      aria-describedby="hint">
+      <effect-composer render-mode="quality">
+        <outline-effect id="outline" blend-mode="skip" color="#1d72ff" strength="2.45" smoothing="1"
+          selection='["Body","Beak_01","Beak_02","Eyes","Eyes001","Eyes003","Eyes004"]'></outline-effect>
+        <bloom-effect id="bloom" blend-mode="skip" strength="0.51" radius="0.24"
+          threshold="0.72" smoothing="0.18"></bloom-effect>
+      </effect-composer>
+      <button type="button" class="ar-view" slot="ar-button" aria-label="Посмотреть пингвина в дополненной реальности">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M3 7V4a1 1 0 0 1 1-1h3m10 0h3a1 1 0 0 1 1 1v3m0 10v3a1 1 0 0 1-1 1h-3M7 21H4a1 1 0 0 1-1-1v-3"/>
+          <path d="m12 5.5 5.7 3.2v6.6L12 18.5l-5.7-3.2V8.7L12 5.5Zm0 13V12m-5.7-3.3L12 12l5.7-3.3"/>
+        </svg>
+        AR
+      </button>
+      <div slot="progress-bar"></div>
+    </model-viewer>
+
+    <footer>
+      <p class="message" id="message" role="status">Для просмотра в 3D запустите сайт через HTTP по инструкции в README.md и включите JavaScript.</p>
+      <div class="effects" role="group" aria-label="Эффекты">
+        <label>
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="2.25" y="2.25" width="19.5" height="19.5" rx="6" stroke-dasharray="3.3 3.25"/>
+            <rect x="6.3" y="6.3" width="11.4" height="11.4" rx="2.9"/>
+          </svg>
+          Контур
+          <input type="checkbox" role="switch" aria-controls="outline" disabled>
+        </label>
+        <label>
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M10 3.3c1.2 6.2 2.3 7.4 8.3 8.7-6 1.2-7.1 2.6-8.3 8.7C8.8 14.6 7.6 13.2 1.7 12 7.6 10.7 8.8 9.5 10 3.3Z"/>
+            <path d="M19 1.8v5.6m-2.8-2.8h5.6m-2 12.3v4.4m-2.2-2.2H22"/>
+          </svg>
+          Свечение
+          <input type="checkbox" role="switch" aria-controls="bloom" disabled>
+        </label>
+      </div>
+      <div class="hint" id="hint">
+        <span>
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M15.5 6.1c4.1.7 6.7 2.6 6.7 5 0 3-4.6 5.4-10.2 5.4S1.8 14.1 1.8 11.1c0-2.5 3.1-4.7 7.9-5.2m-3.1-3 3.6 3.1-3.6 3.3"/>
+            <path d="M12 14.8v3.4"/>
+          </svg>
+          <span class="desktop">Тяните для вращения</span><span class="touch">Вращайте пальцем</span>
+        </span>
+        <span>
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="10.4" cy="10.4" r="7.5"/><path d="m16 16 5.3 5.3M7 10.4h6.8M10.4 7v6.8"/>
+          </svg>
+          <span class="desktop">Масштаб колёсиком</span><span class="touch">Масштаб двумя пальцами</span>
+        </span>
+      </div>
+    </footer>
+  </main>
+</body>
+</html>
